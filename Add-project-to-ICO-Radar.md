@@ -3,6 +3,8 @@ The cyber•Fund ICO Radar is a public web-interface for an open-source database
 ## Step 0 - open Chaingear-form
 Although there are several other options, such as manually creating a pull request to Chaingear repo, the easiest way to create an application to listing is fill the form placed [here.](http://188.166.87.208/#/add_info) 
 
+![](https://i.imgur.com/VqzvzOU.png)
+
 ## Step 1 - Blockchain
 The first page of the form contains fields for describing most common information about a project, such as a project name, its headline and so on. Please, note, that all of the fields except for Tokensale and Project state is required
 * Project name - the name of a project, for example, Raiden Network
@@ -24,6 +26,7 @@ This page contains fields for describing token sale phases.
 * Crowdsale wallets - these fields describe wallets in which funds are collected. Example: address - 0xC257274276a4E539741Ca11b590B9447B26A8051, currency - ETH. Note that you should fill both fields to submit a wallet description
 * Crowdsale contracts - we will ask you to fill this field only if you select Ethereum as a dependency for described project. Also, note that unlike other multiple-values fields on this page, the second field (Contract type) is optional
 After submitting a phase, the form will ask you do you want to describe another token sale page. Note that if you will decide to describe another phase after moving on next pages, you can return to Tokensale Phase description, select last phase in tabs panel: 
+![](https://i.imgur.com/AEh1l6F.png)
 
 and describe new phase here
 
@@ -36,8 +39,9 @@ This page contains fields for describing information related to a whole token sa
 
 ## Step 4 - Tokens
 This page contains fields for describing information related to tokens used by described blockchain project. In each tab only the first four fields are required. Like on Tokensale Phase description page, if you will decide to describe another token after moving on next pages, you can return to Token page, select last token in tabs panel: 
+![](https://i.imgur.com/Bnj9Qk1.png)
 
-and describe new phase here
+and describe new token here
 
 ## Step 5 - Applications
 This page contains fields for describing information related to described project applications. By default, the form will not show fields for describing an application, as not all blockchain projects have applications. But if you have relevant information, you can switch button to yes and describe an application
